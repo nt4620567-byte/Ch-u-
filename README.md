@@ -140,10 +140,12 @@
         <div class="pill">nguyenhuynhngocchau258@gmail.com</div>
       </div>
 
-      <a class="back-btn" href="/" role="button">Quay lại trang chủ</a>
-    </div>
-  </div>
+     <!-- Quay lại trang chủ -->
+  <a class="back-home" href="https://nt4620567-byte.github.io/Nhom4-12van/">
+    ← Quay lại trang chủ
+  </a>
+
+</div>
 
 </body>
 </html>
-Viết cho Ngọc Châu
